@@ -1,0 +1,1 @@
+# turki-ai-trading
